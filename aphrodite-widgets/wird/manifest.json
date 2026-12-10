@@ -1,0 +1,41 @@
+{
+  "key": "wird",
+  "name": "Wird",
+  "icon": "menu_book",
+  "version": "0.1.0",
+  "author": "Wird",
+  "description": "Read the Quran and track your daily Wird from the desktop.",
+  "minShellVersion": "1.0.0",
+  "entry": "WirdAphroditeWidget.qml",
+  "component": "WirdAphroditeWidget",
+  "category": "productivity",
+  "builtIn": false,
+  "showInMenu": true,
+  "config": {
+    "enable": {
+      "type": "bool",
+      "default": false
+    },
+    "placementStrategy": {
+      "type": "string",
+      "default": "free",
+      "options": [
+        "free",
+        "leastBusy",
+        "mostBusy"
+      ]
+    },
+    "x": {
+      "type": "real",
+      "default": 400
+    },
+    "y": {
+      "type": "real",
+      "default": 100
+    },
+    "z": {
+      "type": "real",
+      "default": 0
+    }
+  }
+}
